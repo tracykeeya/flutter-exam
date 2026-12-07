@@ -1,5 +1,0 @@
-// a)
-// declare an integer variable called age and a sign it to value 20, write an if statement tht checks whether the age is greter than 18. display "adult"
-
-int age = 20
-
